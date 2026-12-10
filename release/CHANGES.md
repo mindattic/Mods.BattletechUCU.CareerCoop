@@ -1,5 +1,8 @@
 # Changes
 
+## Renamed (2026-12-10)
+- The MechCommander part is gone from every name: the mod is now `Mods.BattletechUCU.CareerCoop` (repo, folder, DLL, log, namespace) and the download `CareerCoop.<UCU release>.zip`. Installing it removes the Mods.BattletechUCU.MechCommander.CareerCoop folder.
+
 ## v2.4.4-5B (for UCU 2.4.4-5B)
 - **First release of CareerCoop.** SeamlessCoop is split in two: CareerCoop switches on Career co-op, CampaignCoop Campaign co-op. The co-op itself is unchanged and lives in MechCommander Shared, compiled into each. Install one or both; with both, one co-op core runs for both modes (never patched twice).
 - With only CareerCoop installed, Campaign keeps UCU's own MULTIPLAYER button, no automatic hosting and no players list; Career has everything SeamlessCoop had.
