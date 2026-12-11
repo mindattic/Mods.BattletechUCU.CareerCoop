@@ -50,7 +50,7 @@ The seats are what own Mechs, and the save keeps them: the host gives each seat 
    - If your friend accepts while inside their own campaign, their game tells them to go to the main menu and accept again.
    - Also possible: **Esc → COOP → INVITE FRIEND** (Steam's invite list).
    - **No port forwarding, no VPN.** A Steam invite connects you through Steam's relay, whatever your routers. Only joining by IP address (Direct Address) needs an open port or a VPN such as Radmin, so don't use it. COOP → PLAYERS → INVITE shows the connection.
-   - **Dropped?** If a friend's connection drops (not when they leave, are removed, or you close the campaign), their game rejoins you by itself from the main menu, trying for up to 5 minutes (`AutoRejoin`). They keep their seat, colour and Mechs.
+   - **Dropped?** If a friend's connection drops, their game rejoins you by itself from the main menu, trying for up to 5 minutes (`AutoRejoin`). Not when they leave or you remove them. Their game can't tell a drop from you closing the campaign, so if you closed it they wait there until you load a save again (STOP WAITING ends it). They keep their seat, colour and Mechs.
 3. **Who controls what:** the host starts with every Mech; a new player is a **spectator** (sees everything, commands nothing) until the host gives their seat at least one in COOP → MECHS.
    - On the lance screen the owners follow that plan, set for you.
    - Joining mid-battle: the guest is sent the battle and spectates; a Mech the host gives them changes hands between two Mech turns.
@@ -120,6 +120,7 @@ Everything is done with the mouse. The PARTY panel (on screen whenever two playe
 | `HideMultiplayerButton` | `true` | Hide UCU's MULTIPLAYER buttons for Campaign and Career (Esc menu, main menu > CAMPAIGN and > CAREER): COOP replaces them |
 | `GuestWatchesConversations` | `true` | Every guest sees conversations (the host's choices play on their screen) but only the host picks answers |
 | `WinMissionMaxRewards` | `true` | WIN MISSION pays 100% C-Bills, salvage share and reputation |
+| `SkipIntros` | `true` | Skip the boot logos and the opening video (UCU's skip-intro, without the launch option); the default for the checkbox under COOP → OPTIONS → GAME, which is remembered |
 | `PlayersOverlayLeftPercent` / `PlayersOverlayTopPercent` | `1` / `50` | Where the PARTY panel starts, in percent of the screen (100 = flush right/bottom; drag it in game) |
 | `ShowPlayersOverlay` | `true` | In co-op, the PARTY panel lists the players (colour, name, Mechs); move it, send it to a corner or collapse it; COOP under it opens the menu |
 | `GuestFullAccess` | `true` | Your friend gets every ship screen (Mech Bay, Store, Barracks, Engineering, Star Map, contracts, events) when they connect. Off = UCU's MULTIPLAYER checkboxes decide |
